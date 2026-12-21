@@ -37,9 +37,12 @@ Luego visita `http://localhost:3000`.
 | Grande    | 20     |
 | Mediano   | 50     |
 | Pequeño   | 100    |
+| Estrella fugaz | 200 |
 
 ## Características
 
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
+- Power-up **Speed** (diamante cian con “S”): ~18% al destruir un asteroide si no hay otro en pantalla. Duplica velocidad y empuje durante 5 segundos.
+- **Estrella fugaz**: entra cada ~12–20 s, va mucho más rápido, desaparece a los 4–6 s. No parte el nivel; 200 puntos si la derribas.
