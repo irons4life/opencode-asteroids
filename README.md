@@ -28,7 +28,8 @@ Luego visita `http://localhost:3000`.
 | --------- | ---------- |
 | `←` `→`   | Rotar nave |
 | `↑`       | Propulsar  |
-| `Espacio` | Disparar   |
+| `Espacio` | Disparar (mantener para auto-fuego) |
+| `[` `]`   | Cambiar skin de la nave |
 
 ## Puntuación
 
@@ -44,5 +45,12 @@ Luego visita `http://localhost:3000`.
 - 3 vidas con invencibilidad temporal al reaparecer (parpadeo)
 - Asteroides se parten en fragmentos más pequeños al ser destruidos
 - Partículas de explosión al destruir asteroides
-- Power-up **Speed** (diamante cian con “S”): ~18% al destruir un asteroide si no hay otro en pantalla. Duplica velocidad y empuje durante 5 segundos.
+- Power-up **Speed** (diamante cian con “S”): duplica velocidad y empuje durante 5 segundos.
+- Power-up **Triple** (diamante ámbar grande con “T”): 5 s de 3 balas en línea. Sobrevive a muerte y cambio de nivel.
+- Power-up **Shield** (círculo con “H”): 3 cargas, 8 s. Cada choque consume una carga y destruye el objeto.
+- Drops: ~18% al destruir un asteroide; un tipo a la vez por cada power-up.
+- **Skins** de nave (`[` / `]`): CLASSIC, ARROW, DELTA, SCOUT, VIPER (se guarda en localStorage).
 - **Estrella fugaz**: entra cada ~12–20 s, va mucho más rápido, desaparece a los 4–6 s. No parte el nivel; 200 puntos si la derribas.
+
+
+
